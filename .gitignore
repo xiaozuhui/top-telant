@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+dist
+out
+release
+.vscode/*.log
+apps/desktop/dist
+apps/desktop/dist-electron
+apps/desktop/.electron-vite
+*.db
+*.db-shm
+*.db-wal
